@@ -67,7 +67,7 @@ function SortableCard({ item, onEditCard, onDeleteCard }) {
                 label.Color
                   ? {
                       background: label.Color + "22",
-                      color: label.Color + "44",
+                      color: label.Color + "94",
                     }
                   : {}
               }
