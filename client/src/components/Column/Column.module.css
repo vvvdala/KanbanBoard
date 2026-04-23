@@ -1,0 +1,140 @@
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 270px;
+  flex-shrink: 0;
+  background: var(--bg-column);
+  padding: 15px;
+  border-radius: 14px;
+  max-height: calc(100vh - 150px);
+  overflow: hidden;
+}
+
+.columnHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.columnHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.columnDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.columnTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cardCount {
+  font-size: 11px;
+  background: var(--bg-card);
+  color: var(--text-muted);
+  border: 0.5px solid var(--border);
+  border-radius: 20px;
+  padding: 1px 7px;
+  flex-shrink: 0;
+}
+
+.columnActions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  flex-shrink: 0;
+  transition: all 0.15s;
+}
+
+.column:hover .columnActions {
+  opacity: 1;
+}
+
+.actionBtn {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.12s, color 0.12s;
+  padding: 0;
+}
+
+.actionBtn:hover {
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+
+.actionBtnDanger:hover {
+  background: #FCEBEB;
+  color: #A32D2D;
+}
+
+.cardList {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  overflow-y: auto;
+  flex: 1;
+  padding-right: 3px;
+}
+
+.cardList::-webkit-scrollbar {
+  width: 3px;
+}
+
+.cardList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cardList::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 10px;
+}
+
+.addCardBtn {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 8px 9px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 500px;
+  color: var(--text-muted);
+  margin-top: 3px;
+  transition: all 0.15s;
+}
+
+.addCardBtn:hover {
+  background: var(--bg-card);
+  color: var(--text-secondary);
+}
+
+.addCardIcon {
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 400;
+}

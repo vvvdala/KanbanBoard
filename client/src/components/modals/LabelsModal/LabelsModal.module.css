@@ -1,0 +1,128 @@
+.input {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    border: 0.5px solid var(--border-focus);
+    border-radius: 8px;
+    font-family: var(--font);
+    font-size: 14px;
+    color: var(--text-primary);
+    background: var(--bg-page);
+    outline: none;
+    box-sizing: border-box;
+}
+
+.input:focus {
+    border-color: #185FA5;
+}
+
+.input::placeholder {
+    color: var(--text-muted);
+}
+
+.labelsList {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+    max-height: 260px;
+    overflow-y: auto;
+    padding-right: 3px;
+
+}
+
+.labelsList::-webkit-scrollbar {
+    width: 3px;
+}
+
+.labelsList::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.labelsList::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 10px;
+}
+
+.labelBox {
+    display: flex;
+    align-items: center;
+    padding: 6px;
+}
+
+.item {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    flex: 1;
+}
+
+.actionBtns {
+    display: flex;
+    gap: 5px;
+    margin-left: 10px;
+}
+
+.iconBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 6px;
+    transition: all 0.15s;
+}
+
+.iconBtn:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.editBtns {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-top: 5px;
+}
+
+.editBtn {
+    width: 100%;
+    padding: 6px;
+    background: var(--text-primary);
+    color: #FAFAF8;
+    border: none;
+    border-radius: 10px;
+    font-family: var(--font);
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.cancelBtn {
+    width: 100%;
+    padding: 6px;
+    background: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border-focus);
+    border-radius: 10px;
+    font-family: var(--font);
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.editBtn:hover {
+    opacity: 0.85;
+}
+
+.cancelBtn:hover {
+    border-color: var(--color-accent);
+}
+
+.editWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}

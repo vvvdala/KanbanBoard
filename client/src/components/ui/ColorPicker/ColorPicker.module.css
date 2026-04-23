@@ -1,0 +1,66 @@
+.colorBlock {
+    margin-top: 5px;
+    padding: 5px;
+}
+
+.label {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.colorGrid {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.colorItem {
+    width: 25px;
+    height: 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: transform 0.15s, border 0.15s;
+}
+
+.colorItem:hover {
+    transform: scale(0.98);
+}
+
+.active {
+    border: 2px solid var(--border-focus);
+}
+
+.divider {
+    margin: 0 4px;
+    width: 0.5px;
+    height: 18px;
+    background: var(--border-focus);
+}
+
+.customColor {
+    width: 25px;
+    height: 25px;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+}
+
+.customColor input[type="color"] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: none;
+}
+
+.customColor input[type="color"]::-webkit-color-swatch {
+    border: none;
+}
+
+.customColor input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
